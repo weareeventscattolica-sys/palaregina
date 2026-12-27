@@ -1,0 +1,9 @@
+SITO GRATIS PALA REGINA CON PANNELLO ADMIN
+1) Crea account gratuito GitHub e Netlify.
+2) Carica questa cartella in un repository GitHub.
+3) In Netlify: Add new site > Import an existing project > GitHub > scegli il repository. Publish directory: lascia vuoto/punto.
+4) In Netlify: Site configuration > Identity > Enable Identity. Registration: Invite only.
+5) Identity > Services > Git Gateway > Enable Git Gateway.
+6) Identity > Invite users: invita la tua email, imposta la password dal link ricevuto.
+7) Vai su tuosito.netlify.app/admin e accedi: da li modifichi Eventi e Contatti, salvi e il sito si aggiorna.
+Nota: testi delle pagine e 3D restano nel codice; li aggiorno io e ricarichiamo. Eventi passati spariscono da soli.

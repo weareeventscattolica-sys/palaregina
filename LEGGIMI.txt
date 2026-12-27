@@ -1,0 +1,3 @@
+Sito statico Pala Regina con 3D 3.2.6, senza WordPress.
+Apri index.html oppure carica tutta la cartella su hosting gratuito (Netlify Drop, GitHub Pages, Cloudflare Pages).
+Nota: eventi/modifiche da WordPress non funzionano nella versione statica; testi si cambiano nei file HTML.

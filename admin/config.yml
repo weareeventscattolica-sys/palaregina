@@ -1,0 +1,38 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "assets/img/eventi"
+public_folder: "/assets/img/eventi"
+locale: it
+collections:
+  - name: eventi
+    label: Eventi
+    files:
+      - name: lista
+        label: Lista eventi
+        file: data/eventi.json
+        fields:
+          - label: Eventi
+            name: eventi
+            widget: list
+            fields:
+              - {label: Titolo, name: titolo, widget: string}
+              - {label: Data, name: data, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false}
+              - {label: Ora, name: ora, widget: string, required: false}
+              - {label: Categoria, name: categoria, widget: string, required: false}
+              - {label: Descrizione, name: descrizione, widget: text, required: false}
+              - {label: Foto, name: foto, widget: image, required: false}
+              - {label: Mostra pulsante biglietti, name: mostra_pulsante, widget: boolean, default: false}
+              - {label: Testo pulsante, name: testo_pulsante, widget: string, required: false}
+              - {label: Link biglietti, name: link_biglietti, widget: string, required: false}
+  - name: contatti
+    label: Contatti
+    files:
+      - name: dati
+        label: Dati contatti
+        file: data/contatti.json
+        fields:
+          - {label: Telefono, name: telefono, widget: string, required: false}
+          - {label: WhatsApp, name: whatsapp, widget: string, required: false}
+          - {label: Email, name: email, widget: string, required: false}
+          - {label: Indirizzo, name: indirizzo, widget: string, required: false}
