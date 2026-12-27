@@ -12,7 +12,7 @@
       "ora": "20:30"
     },
     {
-      "mostra_pulsante": false,
+      "mostra_pulsante": true,
       "titolo": "prova",
       "data": "2026-12-27",
       "foto": "/assets/img/eventi/foto-padel-3.jpg"
